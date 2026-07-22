@@ -3,39 +3,55 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Peekaboo LLC offers a warm, welcoming setting for elective ultrasound experiences and keepsake memories." />
-  <title>Peekaboo LLC | Ultrasound Experiences & Keepsakes</title>
+  <meta name="description" content="Peek-A-Boo Baby Ultrasound Studio in Winchester, Kentucky offers elective 2D, 3D/4D and 8K imaging, plus gender blood tests starting at 6 weeks." />
+  <meta name="theme-color" content="#f6e8f2" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23f6d9ea'/%3E%3Cpath d='M32 49C19 40 13 33 13 24c0-7 5-12 11-12 4 0 7 3 8 6 2-3 5-6 9-6 6 0 11 5 11 12 0 9-7 16-20 25Z' fill='%23bd5f94'/%3E%3C/svg%3E" />
+  <title>Peek-A-Boo Baby | Ultrasound Studio in Winchester, KY</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Peek-A-Boo Baby Ultrasound Studio",
+    "description": "Elective 2D, 3D/4D and 8K ultrasound imaging experiences with registered sonographers, plus gender blood tests.",
+    "telephone": "+1-859-771-0260",
+    "email": "peekaboollc@yahoo.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "103 N Maple Street",
+      "addressLocality": "Winchester",
+      "addressRegion": "KY",
+      "postalCode": "40391",
+      "addressCountry": "US"
+    }
+  }
+  </script>
 </head>
 
-<body>
+<body data-booking-link="">
   <a class="skip-link" href="#main">Skip to main content</a>
 
   <div class="announcement">
     <div class="container announcement__inner">
-      <span>Now accepting appointments</span>
-      <a href="#contact">Call or message us to reserve your visit</a>
+      <span>Bringing families closer, one heartbeat at a time</span>
+      <a href="tel:+18597710260">Call or text (859) 771-0260</a>
     </div>
   </div>
 
   <header class="site-header" id="top">
     <div class="container nav-wrap">
-      <a class="brand" href="#top" aria-label="Peekaboo LLC home">
-        <span class="brand__mark" aria-hidden="true">
-          <svg viewBox="0 0 64 64" role="img">
-            <path d="M32 53C17 43 10 34 10 23c0-8 5-13 12-13 5 0 8 3 10 7 2-4 5-7 10-7 7 0 12 5 12 13 0 11-7 20-22 30Z"/>
-            <circle cx="25" cy="27" r="2.6"/>
-            <circle cx="39" cy="27" r="2.6"/>
-            <path d="M25 36c4 3 10 3 14 0"/>
-          </svg>
+      <a class="brand" href="#top" aria-label="Peek-A-Boo Baby home">
+        <span class="brand__mark brand__mark--logo" aria-hidden="true">
+          <img src="assets/peek-a-boo-logo.jpg" alt="" />
         </span>
         <span>
-          <strong>Peekaboo</strong>
-          <small>LLC</small>
+          <strong>Peek-A-Boo Baby</strong>
+          <small>ULTRASOUND STUDIO</small>
         </span>
       </a>
 
@@ -47,10 +63,10 @@
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
         <a href="#experience">Experience</a>
         <a href="#packages">Packages</a>
-        <a href="#about">About</a>
+        <a href="#blood-tests">Blood Tests</a>
         <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
-        <a class="button button--small" href="[INSERT-BOOKING-LINK]">Book Now</a>
+        <span class="button button--small button--disabled" data-booking-cta>Booking Coming Soon</span>
       </nav>
     </div>
   </header>
@@ -61,272 +77,130 @@
       <div class="hero__glow hero__glow--two"></div>
 
       <div class="container hero__grid">
-        <div class="hero__copy">
-          <p class="eyebrow">A beautiful first hello</p>
-          <h1>See the little moments you’ll remember forever.</h1>
-          <p class="hero__lead">
-            Peekaboo LLC creates a calm, welcoming experience where growing families
-            can connect, celebrate, and take home meaningful keepsakes.
-          </p>
-
-          <div class="hero__actions">
-            <a class="button" href="[INSERT-BOOKING-LINK]">Schedule Your Visit</a>
-            <a class="button button--ghost" href="#packages">Explore Packages</a>
-          </div>
-
-          <div class="hero__trust">
-            <div>
-              <strong>Comfortable</strong>
-              <span>Family-friendly setting</span>
-            </div>
-            <div>
-              <strong>Memorable</strong>
-              <span>Photos and keepsakes</span>
-            </div>
-            <div>
-              <strong>Personal</strong>
-              <span>Time to enjoy the moment</span>
-            </div>
-          </div>
+        <div class="hero__visual" aria-label="Peek-A-Boo Baby studio services">
+          <img class="hero__logo" src="assets/peek-a-boo-logo.jpg" alt="Peek-A-Boo Baby Ultrasound Studio" />
         </div>
 
-        <div class="hero__visual">
-          <div class="photo-card photo-card--main">
-            <div class="image-placeholder">
-              <span>Insert hero ultrasound or family photo</span>
-              <small>Recommended: 1200 × 1500px</small>
-            </div>
-            <div class="photo-card__caption">
-              <span class="pulse-dot"></span>
-              A moment worth keeping
-            </div>
-          </div>
+        <div class="hero__copy">
+          <p class="eyebrow">Winchester, Kentucky</p>
+          <p class="hero__lead hero__lead--tagline">Bringing families closer <strong>one heartbeat at a time.</strong></p>
 
-          <div class="floating-note">
-            <span aria-hidden="true">♡</span>
-            <div>
-              <strong>Made for families</strong>
-              <small>Bring your loved ones along</small>
-            </div>
+          <div class="hero__actions">
+            <a class="button" href="tel:+18597710260">Call or Text to Book</a>
+            <a class="button button--ghost" href="#packages">Explore Packages</a>
           </div>
         </div>
       </div>
 
       <div class="wave" aria-hidden="true">
-        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
-          <path d="M0,45 C220,115 420,5 700,55 C980,105 1180,25 1440,65 L1440,120 L0,120 Z"></path>
-        </svg>
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0,45 C220,115 420,5 700,55 C980,105 1180,25 1440,65 L1440,120 L0,120 Z"></path></svg>
       </div>
     </section>
 
     <section class="intro section" id="experience">
       <div class="container narrow center">
-        <p class="eyebrow">The Peekaboo experience</p>
-        <h2>More than an appointment. A chance to slow down and connect.</h2>
-        <p>
-          From the first glimpse to later pregnancy milestones, every visit is designed
-          to feel relaxed, joyful, and centered around your growing family.
-        </p>
+        <p class="eyebrow">The Peek-A-Boo experience</p>
+        <h2>A comfortable space to pause, connect and celebrate.</h2>
+        <p>From an early first peek to detailed later-pregnancy images, choose the experience that fits this part of your family’s story.</p>
       </div>
 
       <div class="container feature-grid">
-        <article class="feature-card">
-          <div class="icon-wrap" aria-hidden="true">01</div>
-          <h3>A welcoming space</h3>
-          <p>Settle in, get comfortable, and share the experience with the people closest to you.</p>
-        </article>
-
-        <article class="feature-card">
-          <div class="icon-wrap" aria-hidden="true">02</div>
-          <h3>Beautiful keepsakes</h3>
-          <p>Take home selected images and optional keepsakes that help preserve this chapter.</p>
-        </article>
-
-        <article class="feature-card">
-          <div class="icon-wrap" aria-hidden="true">03</div>
-          <h3>Easy scheduling</h3>
-          <p>Choose a package, reserve your time, and contact us directly with any questions.</p>
-        </article>
+        <article class="feature-card"><div class="icon-wrap" aria-hidden="true">01</div><h3>See the moment</h3><p>Choose from 2D, 3D/4D, color and realistic 8K imaging options.</p></article>
+        <article class="feature-card"><div class="icon-wrap icon-wrap--blue" aria-hidden="true">02</div><h3>Share the joy</h3><p>Create a meaningful experience to enjoy with the people closest to you.</p></article>
+        <article class="feature-card"><div class="icon-wrap icon-wrap--split" aria-hidden="true">03</div><h3>Keep it close</h3><p>Add a heartbeat animal or upgraded images and video to remember the day.</p></article>
       </div>
     </section>
 
     <section class="packages section section--tint" id="packages">
       <div class="container">
         <div class="section-heading">
-          <div>
-            <p class="eyebrow">Packages</p>
-            <h2>Choose the experience that fits your moment.</h2>
-          </div>
-          <p>
-            Replace the sample package names, descriptions, timing, and prices below
-            with Peekaboo LLC’s confirmed offerings.
-          </p>
+          <div><p class="eyebrow">Ultrasound packages</p><h2>Find the right peek for your family.</h2></div>
+          <p>Have questions about timing or which option is right for you? Call or email the studio before reserving.</p>
         </div>
 
-        <div class="package-grid">
-          <article class="package-card">
-            <p class="package-card__tag">Early connection</p>
-            <h3>[Package Name]</h3>
-            <p class="package-card__price">[Price]</p>
-            <p class="package-card__summary">A short visit designed for an early look and a sweet first memory.</p>
-            <ul>
-              <li>[Session length]</li>
-              <li>[Number of printed images]</li>
-              <li>[Digital images or video details]</li>
-              <li>[Recommended weeks]</li>
-            </ul>
-            <a href="[INSERT-BOOKING-LINK]" class="text-link">Book this package <span>→</span></a>
-          </article>
+        <div class="package-group">
+          <div class="package-group__heading"><span>2D</span><div><h3>Early looks & gender scans</h3><p>Simple packages for an early connection or gender scan.</p></div></div>
+          <div class="package-grid package-grid--two">
+            <article class="package-card">
+              <p class="package-card__tag">Starting at 6 weeks</p><h3>First Peek</h3><p class="package-card__price">$60</p>
+              <p class="package-card__summary">An early 2D look and a sweet first connection with your growing baby.</p>
+              <a href="mailto:peekaboollc@yahoo.com?subject=First%20Peek%20Package%20Question" class="text-link">Ask about First Peek <span>→</span></a>
+            </article>
+            <article class="package-card">
+              <p class="package-card__tag package-card__tag--blue">Starting at 15 weeks</p><h3>Gender Scan</h3><p class="package-card__price">$80</p>
+              <p class="package-card__summary">A 2D session created for families ready to learn and celebrate.</p>
+              <a href="mailto:peekaboollc@yahoo.com?subject=Gender%20Scan%20Package%20Question" class="text-link">Ask about Gender Scan <span>→</span></a>
+            </article>
+          </div>
+        </div>
 
-          <article class="package-card package-card--featured">
-            <div class="popular">Most Popular</div>
-            <p class="package-card__tag">Signature experience</p>
-            <h3>[Package Name]</h3>
-            <p class="package-card__price">[Price]</p>
-            <p class="package-card__summary">A longer session with extra time for beautiful images and family connection.</p>
-            <ul>
-              <li>[Session length]</li>
-              <li>[2D / 3D / 4D / HD details]</li>
-              <li>[Digital gallery or video clips]</li>
-              <li>[Included keepsake]</li>
-            </ul>
-            <a href="[INSERT-BOOKING-LINK]" class="button button--full">Book this package</a>
-          </article>
-
-          <article class="package-card">
-            <p class="package-card__tag">Celebration</p>
-            <h3>[Package Name]</h3>
-            <p class="package-card__price">[Price]</p>
-            <p class="package-card__summary">A special session for sharing exciting news and celebrating together.</p>
-            <ul>
-              <li>[Session length]</li>
-              <li>[Gender reveal details, if offered]</li>
-              <li>[Printed and digital images]</li>
-              <li>[Add-on options]</li>
-            </ul>
-            <a href="[INSERT-BOOKING-LINK]" class="text-link">Book this package <span>→</span></a>
-          </article>
+        <div class="package-group package-group--spaced">
+          <div class="package-group__heading"><span>4D</span><div><h3>All Smiles & Mommy & Me</h3><p>Best imaging window: 24–36 weeks.</p></div></div>
+          <div class="package-grid package-grid--four">
+            <article class="package-card"><p class="package-card__tag">15 minute scan</p><h3>All Smiles</h3><p class="package-card__price">$125</p><p class="package-card__summary">Black-and-white images.</p><a href="mailto:peekaboollc@yahoo.com?subject=All%20Smiles%20Black%20and%20White%20Question" class="text-link">Ask about this package <span>→</span></a></article>
+            <article class="package-card"><p class="package-card__tag package-card__tag--blue">15 minute scan</p><h3>All Smiles Color</h3><p class="package-card__price">$145</p><p class="package-card__summary">Color images.</p><a href="mailto:peekaboollc@yahoo.com?subject=All%20Smiles%20Color%20Question" class="text-link">Ask about this package <span>→</span></a></article>
+            <article class="package-card"><p class="package-card__tag">30 minute scan</p><h3>Mommy &amp; Me</h3><p class="package-card__price">$165</p><p class="package-card__summary">Black-and-white images with more time together.</p><a href="mailto:peekaboollc@yahoo.com?subject=Mommy%20and%20Me%20Black%20and%20White%20Question" class="text-link">Ask about this package <span>→</span></a></article>
+            <article class="package-card package-card--featured"><div class="popular">Full color</div><p class="package-card__tag package-card__tag--blue">30 minute scan</p><h3>Mommy &amp; Me Color</h3><p class="package-card__price">$185</p><p class="package-card__summary">Color images with more time together.</p><a href="mailto:peekaboollc@yahoo.com?subject=Mommy%20and%20Me%20Color%20Question" class="text-link">Ask about this package <span>→</span></a></article>
+          </div>
         </div>
 
         <div class="addons">
-          <div>
-            <p class="eyebrow">Optional add-ons</p>
-            <h3>Make your visit even more memorable.</h3>
-          </div>
-          <div class="chip-list">
-            <span>[Heartbeat animal]</span>
-            <span>[Additional prints]</span>
-            <span>[Digital upgrade]</span>
-            <span>[Gift certificate]</span>
-            <span>[Other keepsake]</span>
+          <div><p class="eyebrow">Optional add-ons</p><h3>Make the memory your own.</h3></div>
+          <div class="addon-list">
+            <div><strong>Heartbeat animal</strong><span>$25</span></div>
+            <div><strong>Realistic 8K picture &amp; video</strong><span>$20</span></div>
+            <div><strong>Weight check</strong><span>$10</span></div>
+            <div><strong>HD Live feature</strong><span>$20</span></div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="about section" id="about">
-      <div class="container about__grid">
-        <div class="about__visual">
-          <div class="image-placeholder image-placeholder--landscape">
-            <span>Insert studio, owner, or client photo</span>
-            <small>Recommended: 1200 × 900px</small>
-          </div>
-          <div class="about__badge">
-            <strong>Local care</strong>
-            <span>Thoughtfully created for growing families</span>
-          </div>
+    <section class="blood-tests section" id="blood-tests">
+      <div class="container blood-tests__grid">
+        <div class="blood-tests__intro">
+          <p class="eyebrow">Starting at 6 weeks</p>
+          <h2>Find out early with a SneakPeek gender blood test.</h2>
+          <p>Kits are stocked on site at the studio. SneakPeek Clinical advertises 99.9% accuracy; timing can be affected by mail delays outside the studio’s control.</p>
+          <div class="accuracy-badge"><strong>99.9%</strong><span>accuracy advertised by SneakPeek Clinical</span></div>
         </div>
-
-        <div class="about__copy">
-          <p class="eyebrow">About Peekaboo LLC</p>
-          <h2>A personal, local experience for one of life’s biggest moments.</h2>
-          <p>
-            [Insert a short business story here. Explain who founded Peekaboo LLC,
-            why the business was created, and what families can expect when they visit.]
-          </p>
-          <p>
-            [Add credentials, years of experience, community connections, or a sentence
-            describing the atmosphere and values of the studio.]
-          </p>
-
-          <div class="signature">
-            <span>[Owner Name]</span>
-            <small>Owner, Peekaboo LLC</small>
-          </div>
+        <div class="blood-test-options">
+          <article><div><p class="package-card__tag">Results in 2 days</p><h3>Standard Blood Test</h3></div><strong>$129</strong></article>
+          <article><div><p class="package-card__tag package-card__tag--blue">Results next day</p><h3>FastTrack Blood Test</h3></div><strong>$149</strong></article>
+          <div class="blood-test-addon"><span aria-hidden="true">＋</span><p><strong>Add an ultrasound for $30 more</strong><br />Ask the studio which ultrasound option is included.</p></div>
         </div>
       </div>
     </section>
 
-    <section class="gallery section section--soft">
-      <div class="container">
-        <div class="section-heading section-heading--center">
-          <div>
-            <p class="eyebrow">A peek inside</p>
-            <h2>Sweet memories from the Peekaboo family.</h2>
-          </div>
-          <p>Use only client photos for which the business has clear permission to publish.</p>
+    <section class="booking-preview section section--soft" id="booking">
+      <div class="container booking-card">
+        <div>
+          <p class="eyebrow">Online booking</p>
+          <h2>A simpler way to reserve is coming soon.</h2>
+          <p>The planned booking experience will let you choose a package, take the earliest available appointment, and reserve it with a $20 deposit.</p>
         </div>
-
-        <div class="gallery-grid">
-          <div class="image-placeholder"><span>Gallery photo 1</span></div>
-          <div class="image-placeholder"><span>Gallery photo 2</span></div>
-          <div class="image-placeholder"><span>Gallery photo 3</span></div>
-          <div class="image-placeholder"><span>Gallery photo 4</span></div>
+        <div class="booking-steps" aria-label="Planned booking steps">
+          <div><span>1</span><p><strong>Choose a package</strong><small>Pick your ultrasound or blood test.</small></p></div>
+          <div><span>2</span><p><strong>Take the next opening</strong><small>Appointments are offered from the earliest time forward.</small></p></div>
+          <div><span>3</span><p><strong>Reserve with $20</strong><small>Pay the planned deposit securely online.</small></p></div>
+        </div>
+        <div class="booking-card__action">
+          <span class="button button--disabled" data-booking-cta>Online Booking Coming Soon</span>
+          <a href="tel:+18597710260" class="text-link">Call or text for availability <span>→</span></a>
         </div>
       </div>
-    </section>
-
-    <section class="testimonial section">
-      <div class="container narrow center">
-        <p class="eyebrow">Kind words</p>
-        <blockquote>
-          “Replace this with a real client review from Facebook or Google after receiving
-          permission to feature it.”
-        </blockquote>
-        <p class="testimonial__name">— [Client First Name or Initial]</p>
-      </div>
+      <!-- Booking scaffold: set data-booking-link on <body> to the live hosted booking URL. script.js will activate every data-booking-cta automatically. -->
     </section>
 
     <section class="faq section section--tint" id="faq">
       <div class="container faq__grid">
-        <div>
-          <p class="eyebrow">Frequently asked questions</p>
-          <h2>Helpful details before your visit.</h2>
-          <p>
-            Update these answers to match Peekaboo LLC’s actual policies and services.
-          </p>
-          <a class="button button--ghost-dark" href="#contact">Ask us a question</a>
-        </div>
-
+        <div><p class="eyebrow">Frequently asked questions</p><h2>Helpful details before you reach out.</h2><p>For preparation instructions, guest policies and appointment availability, contact the studio directly.</p><a class="button button--ghost-dark" href="mailto:peekaboollc@yahoo.com?subject=Question%20for%20Peek-A-Boo%20Baby">Ask a question</a></div>
         <div class="accordion">
-          <details>
-            <summary>When is the best time to schedule?</summary>
-            <p>[Insert guidance for each package and recommended stage of pregnancy.]</p>
-          </details>
-
-          <details>
-            <summary>Can family members come with me?</summary>
-            <p>[Insert guest policy, room capacity, and guidance for children.]</p>
-          </details>
-
-          <details>
-            <summary>How should I prepare for my appointment?</summary>
-            <p>[Insert hydration, arrival-time, identification, or other preparation instructions.]</p>
-          </details>
-
-          <details>
-            <summary>What happens if clear images are not possible?</summary>
-            <p>[Insert rescan, refund, or image-quality policy.]</p>
-          </details>
-
-          <details>
-            <summary>Is this a medical or diagnostic ultrasound?</summary>
-            <p>
-              Peekaboo LLC provides elective ultrasound experiences only. These sessions
-              do not replace medical care, diagnostic imaging, or appointments with a
-              licensed prenatal healthcare provider. [Have the business confirm this wording.]
-            </p>
-          </details>
+          <details><summary>When can I book a First Peek?</summary><p>The First Peek package starts at 6 weeks and is priced at $60.</p></details>
+          <details><summary>When is 4D imaging recommended?</summary><p>The studio’s recommended window for its 4D packages is 24–36 weeks.</p></details>
+          <details><summary>How early is gender testing available?</summary><p>SneakPeek gender blood testing is available starting at 6 weeks. A Gender Scan is available starting at 15 weeks.</p></details>
+          <details><summary>Can I book online?</summary><p>Online booking and the planned $20 deposit checkout are coming soon. For now, call, text or email the studio.</p></details>
+          <details><summary>Are these diagnostic ultrasounds?</summary><p>Peek-A-Boo Baby offers elective imaging experiences. These services should not replace prenatal care or diagnostic imaging from your healthcare provider.</p></details>
         </div>
       </div>
     </section>
@@ -334,101 +208,34 @@
     <section class="contact section" id="contact">
       <div class="container contact-card">
         <div class="contact-card__copy">
-          <p class="eyebrow">Contact & booking</p>
-          <h2>Ready for your Peekaboo moment?</h2>
-          <p>
-            Contact us with questions, ask about availability, or use the booking link
-            to reserve your appointment.
-          </p>
-
+          <p class="eyebrow">Contact the studio</p><h2>Ready for your Peek-A-Boo moment?</h2>
+          <p>Get in touch for current availability, help choosing a package or questions about your visit.</p>
           <div class="contact-list">
-            <a href="tel:+18597710260">
-              <span aria-hidden="true">☎</span>
-              <div><small>Call or text</small><strong>(859) 771-0260</strong></div>
-            </a>
-
-            <a href="mailto:[INSERT-EMAIL]">
-              <span aria-hidden="true">✉</span>
-              <div><small>Email</small><strong>[INSERT EMAIL ADDRESS]</strong></div>
-            </a>
-
-            <div>
-              <span aria-hidden="true">⌖</span>
-              <div><small>Visit</small><strong>[INSERT FULL ADDRESS]</strong></div>
-            </div>
+            <a href="tel:+18597710260"><span aria-hidden="true">☎</span><div><small>Call or text</small><strong>(859) 771-0260</strong></div></a>
+            <a href="mailto:peekaboollc@yahoo.com"><span aria-hidden="true">✉</span><div><small>Email</small><strong>peekaboollc@yahoo.com</strong></div></a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=103+N+Maple+Street+Winchester+KY+40391"><span aria-hidden="true">⌖</span><div><small>Visit</small><strong>103 N Maple Street<br />Winchester, KY 40391</strong></div></a>
           </div>
-
-          <div class="contact-actions">
-            <a class="button" href="[INSERT-BOOKING-LINK]">Book Online</a>
-            <a class="button button--ghost-dark" href="https://www.facebook.com/peekaboollc">Facebook</a>
-          </div>
+          <div class="contact-actions"><a class="button" href="tel:+18597710260">Call or Text</a><a class="button button--ghost-dark" href="mailto:peekaboollc@yahoo.com?subject=Peek-A-Boo%20Baby%20Appointment">Send an Email</a></div>
         </div>
-
-        <div class="hours">
-          <h3>Studio Hours</h3>
-          <dl>
-            <div><dt>Monday</dt><dd>[Hours]</dd></div>
-            <div><dt>Tuesday</dt><dd>[Hours]</dd></div>
-            <div><dt>Wednesday</dt><dd>[Hours]</dd></div>
-            <div><dt>Thursday</dt><dd>[Hours]</dd></div>
-            <div><dt>Friday</dt><dd>[Hours]</dd></div>
-            <div><dt>Saturday</dt><dd>[Hours]</dd></div>
-            <div><dt>Sunday</dt><dd>[Hours]</dd></div>
-          </dl>
-          <p class="hours__note">[By appointment only / same-day availability wording]</p>
-        </div>
+        <aside class="hours contact-note" aria-label="Booking information">
+          <span class="contact-note__icon" aria-hidden="true">♡</span>
+          <h3>Appointments</h3>
+          <p>Online scheduling is being prepared. Until then, contact the studio directly to ask about the next available time.</p>
+          <p class="hours__note">Online booking coming soon</p>
+        </aside>
       </div>
     </section>
 
-    <section class="disclaimer">
-      <div class="container">
-        <p>
-          <strong>Important:</strong> Elective ultrasound services are not a substitute
-          for prenatal medical care or diagnostic ultrasound. Clients should remain under
-          the care of a qualified healthcare provider throughout pregnancy. Final language
-          should be reviewed and approved by Peekaboo LLC.
-        </p>
-      </div>
-    </section>
+    <section class="disclaimer"><div class="container"><p><strong>Important:</strong> Elective ultrasound services are not a substitute for prenatal medical care or diagnostic ultrasound. Clients should remain under the care of a qualified healthcare provider throughout pregnancy. Service details, timing and prices are subject to confirmation by the studio.</p></div></section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-grid">
-      <div>
-        <a class="brand brand--footer" href="#top">
-          <span class="brand__mark" aria-hidden="true">
-            <svg viewBox="0 0 64 64">
-              <path d="M32 53C17 43 10 34 10 23c0-8 5-13 12-13 5 0 8 3 10 7 2-4 5-7 10-7 7 0 12 5 12 13 0 11-7 20-22 30Z"/>
-              <circle cx="25" cy="27" r="2.6"/>
-              <circle cx="39" cy="27" r="2.6"/>
-              <path d="M25 36c4 3 10 3 14 0"/>
-            </svg>
-          </span>
-          <span><strong>Peekaboo</strong><small>LLC</small></span>
-        </a>
-        <p>A warm and memorable experience for growing families.</p>
-      </div>
-
-      <div>
-        <h3>Explore</h3>
-        <a href="#packages">Packages</a>
-        <a href="#about">About</a>
-        <a href="#faq">FAQ</a>
-        <a href="#contact">Contact</a>
-      </div>
-
-      <div>
-        <h3>Connect</h3>
-        <a href="tel:+18597710260">(859) 771-0260</a>
-        <a href="mailto:[INSERT-EMAIL]">[INSERT EMAIL]</a>
-        <a href="https://www.facebook.com/peekaboollc">Facebook</a>
-      </div>
+      <div><a class="brand brand--footer" href="#top"><span class="brand__mark brand__mark--logo" aria-hidden="true"><img src="assets/peek-a-boo-logo.jpg" alt="" /></span><span><strong>Peek-A-Boo Baby</strong><small>ULTRASOUND STUDIO</small></span></a><p>Bringing families closer, one heartbeat at a time.</p></div>
+      <div><h3>Explore</h3><a href="#packages">Packages</a><a href="#blood-tests">Blood Tests</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+      <div><h3>Connect</h3><a href="tel:+18597710260">(859) 771-0260</a><a href="mailto:peekaboollc@yahoo.com">peekaboollc@yahoo.com</a><span>103 N Maple Street<br />Winchester, KY 40391</span></div>
     </div>
-
-    <div class="container footer-bottom">
-      <p>© <span id="year"></span> Peekaboo LLC. All rights reserved.</p>
-      <p><a href="[INSERT-PRIVACY-PAGE]">Privacy</a> · <a href="[INSERT-POLICIES-PAGE]">Policies</a></p>
-    </div>
+    <div class="container footer-bottom"><p>© <span id="year"></span> Peek-A-Boo Baby. All rights reserved.</p><p>2D · 3D/4D · 8K imaging</p></div>
   </footer>
 
   <script src="script.js"></script>

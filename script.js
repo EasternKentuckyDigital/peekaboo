@@ -20,3 +20,19 @@ const year = document.querySelector("#year");
 if (year) {
   year.textContent = new Date().getFullYear();
 }
+
+// Booking integration scaffold:
+// Add the live hosted scheduling URL to data-booking-link on <body>.
+// Every placeholder CTA will become an active "Book Online" link automatically.
+const bookingLink = document.body.dataset.bookingLink?.trim();
+
+if (bookingLink) {
+  document.querySelectorAll("[data-booking-cta]").forEach((placeholder) => {
+    const link = document.createElement("a");
+    link.className = placeholder.className.replace("button--disabled", "").trim();
+    link.href = bookingLink;
+    link.textContent = "Book Online";
+    link.setAttribute("data-booking-cta", "");
+    placeholder.replaceWith(link);
+  });
+}
